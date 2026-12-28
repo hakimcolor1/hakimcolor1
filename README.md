@@ -22,13 +22,11 @@ I'm Muhammad Azizul Hakim, a full stack developer from Jashore, Bangladesh. I've
 
 ## New account, same developer
 
-My earlier GitHub account was deleted, so I started again here. This was its last year, from October 2025 to October 2026.
+My earlier GitHub account was deleted, so I started again here. These are real screenshots of it from 13 October 2026, with 1,506 contributions in the last year and 1,352 of them in 2026.
 
-<p>
-  <picture>
-    <source media="(max-width: 600px)" srcset="assets/story-mobile.svg">
-    <img src="assets/story.svg" width="100%" alt="3D contribution graph of my earlier GitHub account: 1,506 contributions from October 2025 to October 2026, 1,352 of them in 2026. The busiest days are in July and August.">
-  </picture>
+<p align="center">
+  <img src="assets/Screenshot%202026-10-13%20232638.png" alt="Screenshot of my earlier GitHub account: 1,506 contributions in the last year">
+  <img src="assets/Screenshot%202026-10-13%20232655.png" alt="Screenshot of my earlier GitHub account: 1,352 contributions in 2026">
 </p>
 
 ## What I build
