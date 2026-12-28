@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="124" height="44" viewBox="0 0 124 44" role="img">
+<title>Résumé</title>
+<rect x="1" y="1" width="122" height="42" rx="11" fill="#0b0d0c" stroke="#33403a" stroke-width="1.5"/><path transform="translate(16 13) scale(.75)" fill="#86efac" d="M5 1h9l6 6v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2Zm8 2.2V8h4.8L13 3.2ZM7 12v2h9v-2H7Zm0 4v2h9v-2H7Z"/><text font-family='-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif' x="43" y="27.5" font-size="16" font-weight="600" fill="#fafafa">Résumé</text>
+</svg>
