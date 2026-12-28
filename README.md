@@ -18,7 +18,31 @@
   <a href="mailto:hakimcolor777@gmail.com"><img src="assets/link-email.svg" height="36" alt="Email"></a>
 </p>
 
-I'm Muhammad Azizul Hakim, a full stack developer from Jashore, Bangladesh. I've been freelancing since 2023, and I care about speed, clean code and the details people notice. Search **hakimcolor** on any platform and you'll find me.
+I'm Muhammad Azizul Hakim, a full stack developer from Jashore, Bangladesh. I build SaaS products, web apps and WordPress stores, and I've been freelancing since 2023. Search **hakimcolor** on any platform and you'll find me.
+
+## SaaS products I've built
+
+Two of my own products, both live and made for businesses in Bangladesh.
+
+<p>
+  <a href="https://restopos-frontend-gamma.vercel.app">
+    <picture>
+      <source media="(max-width: 600px)" srcset="assets/restopos-mobile.svg">
+      <img src="assets/restopos.svg" width="100%" alt="RestoPOS, a restaurant POS SaaS. POS and billing, kitchen display, online ordering, works offline, bKash and Nagad, Bangla and English. Built with Next.js, TypeScript, Tailwind CSS, NestJS, Prisma, PostgreSQL, Redis, Socket.IO and Docker.">
+    </picture>
+  </a>
+</p>
+
+<p>
+  <a href="https://pharmacloud-web.vercel.app">
+    <picture>
+      <source media="(max-width: 600px)" srcset="assets/pharma-mobile.svg">
+      <img src="assets/pharma.svg" width="100%" alt="Pharma, a multi-tenant pharmacy management SaaS. POS and billing, batch and expiry tracking, purchases and returns, accounting, staff roles, Bangla and English. Built with Next.js, React, TypeScript, Tailwind CSS, TanStack Query, NestJS, Prisma, PostgreSQL and Docker.">
+    </picture>
+  </a>
+</p>
+
+Open [RestoPOS](https://restopos-frontend-gamma.vercel.app) or [Pharma](https://pharmacloud-web.vercel.app).
 
 ## New account, same developer
 
